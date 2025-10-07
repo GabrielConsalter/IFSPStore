@@ -8,14 +8,15 @@ namespace IFSPStore.Domain.Entities
         {
             
         }
-        public Product (int id, string name, decimal price, decimal quantity, DateTime buyDate, string unitSold, Group group) : base(id)
+        public Product (int id, string name, decimal price, decimal quantity, DateTime buyDate, string unitSold, Category category) : base(id)
         {
             Name = name;
             Price = price;
             Quantity = quantity;
             BuyDate = buyDate;
             UnitSold = unitSold;
-            Group = group;
+            Category = category;
+
         }
 
         public string Name { get; set; }
@@ -23,6 +24,6 @@ namespace IFSPStore.Domain.Entities
         public decimal Quantity { get; set; }
         public DateTime BuyDate { get; set; }
         public string UnitSold { get; set; }
-        public Group Group { get; set; }
+        public Category Category { get; set; }
     }
 }
